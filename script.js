@@ -37,7 +37,7 @@ if (form) {
     }
 
     // Mobile validation
-    if (mobile === "") {
+    if (mobile.length !== 11) {
       showError("mobileError", "Please enter your mobile number.");
       ok = false;
     }
